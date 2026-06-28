@@ -1,0 +1,1 @@
+{"name":"filesystem","tools":[{"name":"read_file","description":"Read files from allowed roots","risk":"low","tags":["files"]},{"name":"write_file","description":"Write project files","risk":"high","tags":["files","mutation"]}]}
